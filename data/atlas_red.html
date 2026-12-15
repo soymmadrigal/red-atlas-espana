@@ -9,8 +9,10 @@
 @media (prefers-color-scheme:dark){:root{--bg:#141413;--panel:#1e1e1c;--ink:#ecebe6;--muted:#9a9993;--line:#33332f;--edge:rgba(220,220,210,.22);--hi:#ff6b6b;--accent:#7aa2ff}}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-#app{display:grid;grid-template-columns:320px 1fr;height:100vh}
-aside{background:var(--panel);border-right:1px solid var(--line);overflow:auto;padding:16px}
+#app{display:grid;grid-template-columns:260px 1fr;height:100vh}
+#app.sin-panel{grid-template-columns:1fr}
+#app.sin-panel aside{display:none}
+aside{background:var(--panel);border-right:1px solid var(--line);overflow:auto;padding:12px 12px 12px 14px;font-size:13px}
 h1{font-size:17px;margin:0 0 4px}
 .sub{color:var(--muted);font-size:12.5px;margin:0 0 14px}
 .tabs{display:flex;gap:6px;margin-bottom:14px}
@@ -99,7 +101,7 @@ canvas.drag{cursor:grabbing}
 <main>
   <canvas id="c"></canvas>
   <div id="tip"></div>
-  <div id="hud"><button id="fit">Encajar</button><button id="relax">Recolocar</button><button id="lbl">Etiquetas: auto</button></div>
+  <div id="hud"><button id="panel">Ocultar panel</button><button id="fit">Encajar</button><button id="relax">Recolocar</button><button id="lbl">Etiquetas: auto</button></div>
 </main>
 </div>
 <script>
@@ -392,7 +394,7 @@ function centerOn(n){ const r=cv.getBoundingClientRect(); T.x=r.width/2-n.x*T.k;
 // ---------- controles
 function controls(){
   const fe=$('#fEstado'); fe.style.display = mode==='espana' ? '' : 'none';
-  fe.innerHTML='<legend>Estado de la relación</legend>' + Object.entries(ESTADOS).map(([k,v]) =>
+  fe.innerHTML='<legend>Estado de la relación</legend>' + Object.entries(ESTADOS).filter(([k]) => G.edges.some(e=>e.estado===k)).map(([k,v]) =>
     `<label class="chk"><input type="checkbox" data-e="${k}" ${st.estado[k]?'checked':''}><span class="ln" style="border-top-style:${k==='C'?'solid':k==='I'?'dashed':'dotted'}"></span>${v} (${k})</label>`).join('');
   fe.querySelectorAll('input').forEach(i => i.onchange = () => { st.estado[i.dataset.e]=i.checked; alpha=Math.max(alpha,.3); if(sel) select(sel); });
   const ff=$('#fFam'); ff.style.display = mode==='espana' ? '' : 'none';
@@ -461,6 +463,8 @@ document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
 function load(name){ mode=name; G=build(name); st.cat={}; sel=null; path=null; paths=[]; select(null); controls(); alpha=1;
   for (let i=0;i<(name==='global'?220:400);i++) tick(); fit(); }
 addEventListener('resize', () => { resize(); });
+$('#panel').onclick = () => { const a=$('#app'), off=a.classList.toggle('sin-panel');
+  $('#panel').textContent = off ? 'Mostrar panel' : 'Ocultar panel'; resize(); fit(path ? [...path.nodes] : null); };
 resize(); load('espana'); loop();
 </script>
 </body>
