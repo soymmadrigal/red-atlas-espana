@@ -4,7 +4,7 @@ Atlas Network es una fundación de Arlington (Virginia, Estados Unidos) que cone
 
 Se puede consultar en [red-atlas-espana.streamlit.app](https://red-atlas-espana.streamlit.app) y tiene tres vistas.
 
-El visor interactivo dibuja dos grafos. El de España tiene 114 nodos (16 socios españoles de Atlas, 68 personas, partidos, eventos y otras entidades) y 249 relaciones, clasificadas por tipo: cargos, eventos, política, pertenencia a la red, dinero, firmas de manifiestos y premios. El global reúne a los 724 socios que figuraban en el directorio público de Atlas entre 2015 y 2021, de 170 países, y une a dos organizaciones cuando Atlas las cita juntas en sus propios artículos. Son 4.089 relaciones, y el grosor de cada línea indica cuántos artículos comparten.
+El visor interactivo dibuja dos grafos. El de España tiene 114 nodos (16 socios españoles de Atlas, 68 personas, partidos, eventos y otras entidades) y 249 relaciones, clasificadas por tipo: cargos, eventos, política, pertenencia a la red, dinero, firmas de manifiestos y premios. El global reúne a los 724 socios que figuraban en el directorio público de Atlas entre 2015 y 2021, de 170 países, y une a dos organizaciones cuando Atlas las cita juntas en sus propios artículos. Son 3.365 conexiones de ese tipo, más las 724 que unen a cada socio con Atlas, y el grosor de cada línea indica cuántos artículos comparten.
 
 En las vistas «Datos España» y «Datos red global» están las mismas relaciones en forma de tabla. Se pueden filtrar por tipo, por estado, por país o por una persona o entidad concreta, y descargar completas en CSV o en GEXF, el formato que abre Gephi.
 
