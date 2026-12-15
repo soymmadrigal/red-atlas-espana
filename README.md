@@ -30,3 +30,7 @@ streamlit run streamlit_app.py
 ## Errores y correcciones
 
 Si encuentran un dato equivocado o una relación que falta, abran una *issue* en este repositorio con la fuente que lo respalde.
+
+## Licencia
+
+Los datos, el visor y el código se publican con licencia [Creative Commons Atribución 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Pueden copiarlos, adaptarlos y reutilizarlos, también con fines comerciales, siempre que citen la fuente con un enlace a este repositorio o a la aplicación e indiquen si han hecho cambios.
