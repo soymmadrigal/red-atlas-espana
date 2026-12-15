@@ -25,21 +25,39 @@ st.html("<style>header[data-testid=stHeader]{display:none}"
 # ---------------------------------------------------------------- lectura (una vez por proceso)
 # cache_resource: un solo objeto compartido por todas las sesiones, sin copias por visita.
 # Nadie modifica estos objetos en sitio (los filtros crean DataFrames nuevos).
-@st.cache_resource(show_spinner=False)
-def leer_html() -> str:
+# La fecha de modificación forma parte de la clave de caché: si un fichero de data/ cambia
+# (por ejemplo, tras un git pull en el servidor), se vuelve a leer sin reiniciar la app.
+def version(nombre: str) -> float:
+    return (DATA / nombre).stat().st_mtime
+
+
+@st.cache_resource(show_spinner=False, max_entries=4)
+def _leer_html(mtime: float) -> str:
     return (DATA / "atlas_red.html").read_text(encoding="utf-8")
 
 
-@st.cache_resource(show_spinner=False)
+def leer_html() -> str:
+    return _leer_html(version("atlas_red.html"))
+
+
 def leer_csv(nombre: str) -> pd.DataFrame:
+    return _leer_csv(nombre, version(nombre))
+
+
+@st.cache_resource(show_spinner=False, max_entries=16)
+def _leer_csv(nombre: str, mtime: float) -> pd.DataFrame:
     df = pd.read_csv(DATA / nombre, encoding="utf-8-sig", dtype=str, keep_default_na=False)
     # Columna auxiliar en minúsculas para buscar rápido sin recalcular en cada tecla.
     df["_texto"] = df.astype(str).agg(" ".join, axis=1).str.lower()
     return df
 
 
-@st.cache_resource(show_spinner=False)
 def leer_bytes(nombre: str) -> bytes:
+    return _leer_bytes(nombre, version(nombre))
+
+
+@st.cache_resource(show_spinner=False, max_entries=16)
+def _leer_bytes(nombre: str, mtime: float) -> bytes:
     return (DATA / nombre).read_bytes()
 
 
