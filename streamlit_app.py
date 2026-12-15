@@ -14,7 +14,12 @@ DATA = Path(__file__).parent / "data"
 MAX_BUSQUEDA = 80          # caracteres; evita filtrados absurdamente largos
 MAX_FILAS = 5000           # techo de filas que se mandan al navegador en una tabla
 
-st.set_page_config(page_title="Red Atlas Network en España", page_icon=":material/hub:", layout="wide")
+st.set_page_config(page_title="Red Atlas Network en España", page_icon=":material/hub:", layout="wide",
+                   initial_sidebar_state="collapsed")
+
+# Menos margen alrededor del contenido: el visor necesita todo el ancho posible.
+st.html("<style>header[data-testid=stHeader]{display:none}"
+        ".block-container{padding:.6rem 1rem 0 1rem;max-width:100%}</style>")
 
 
 # ---------------------------------------------------------------- lectura (una vez por proceso)
@@ -67,10 +72,15 @@ def tabla(df: pd.DataFrame, **kw) -> None:
 
 
 # ---------------------------------------------------------------- interfaz
-st.sidebar.title("Red Atlas Network")
-vista = st.sidebar.radio("Vista", ["Visor interactivo", "Datos España", "Datos red global"])
-alto = st.sidebar.slider("Alto del visor (px)", 600, 1400, 900, 50) if vista == "Visor interactivo" else None
-st.sidebar.caption("Estado de cada relación: C = confirmado · I = indicio")
+c_vista, c_alto = st.columns([4, 1], vertical_alignment="center")
+vista = c_vista.segmented_control("Vista", ["Visor interactivo", "Datos España", "Datos red global"],
+                                  default="Visor interactivo", label_visibility="collapsed") or "Visor interactivo"
+alto = None
+if vista == "Visor interactivo":
+    with c_alto.popover("Alto del visor", width="stretch"):
+        alto = st.slider("Alto (px)", 600, 1600, 820, 20)
+else:
+    c_alto.caption("C = confirmado · I = indicio")
 
 try:
     if vista == "Visor interactivo":
