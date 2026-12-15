@@ -10,7 +10,7 @@
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 #app{display:grid;grid-template-columns:260px 1fr;height:100vh}
-#app.sin-panel{grid-template-columns:1fr}
+#app.sin-panel{grid-template-columns:1fr;grid-template-rows:1fr}
 #app.sin-panel aside{display:none}
 aside{background:var(--panel);border-right:1px solid var(--line);overflow:auto;padding:12px 12px 12px 14px;font-size:13px}
 h1{font-size:17px;margin:0 0 4px}
@@ -55,7 +55,8 @@ label.chk:hover .solo{visibility:visible}
 .paso .n{font-weight:600;cursor:pointer;color:var(--accent)}
 .alts{display:flex;gap:5px;flex-wrap:wrap;margin:6px 0 4px}
 .all{border:0;background:none;color:var(--accent);font:inherit;font-size:12px;cursor:pointer;padding:0;margin-top:3px}
-main{position:relative;overflow:hidden}
+main{position:relative;overflow:hidden;min-height:0}
+canvas{touch-action:none}
 canvas{display:block;width:100%;height:100%;cursor:grab}
 canvas.drag{cursor:grabbing}
 #tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:12.5px;max-width:320px;box-shadow:0 4px 14px rgba(0,0,0,.12);display:none}
@@ -63,7 +64,7 @@ canvas.drag{cursor:grabbing}
 #hud button{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:6px;padding:5px 10px;cursor:pointer;font:inherit;font-size:12.5px}
 #toggle{display:none}
 .note{font-size:12px;color:var(--muted);margin-top:14px}
-@media (max-width:760px){#app{grid-template-columns:1fr;grid-template-rows:auto 1fr}aside{max-height:45vh;border-right:0;border-bottom:1px solid var(--line)}}
+@media (max-width:760px){#app{grid-template-columns:1fr;grid-template-rows:42vh minmax(0,1fr)}aside{min-height:0;border-right:0;border-bottom:1px solid var(--line)}#hud{left:8px;right:8px;bottom:8px;flex-wrap:wrap;justify-content:flex-end}#hud button{padding:7px 10px}#tip{max-width:calc(100% - 20px)}}
 </style>
 </head>
 <body>
@@ -279,17 +280,28 @@ function fit(only){
 // ---------- interacción
 function pick(mx,my){ const [x,y]=toWorld(mx,my); let best=null,bd=1e9;
   for (const n of G.nodes){ if(!nodeOn(n)) continue; const d=Math.hypot(n.x-x,n.y-y); if (d<radius(n)+4/T.k && d<bd){bd=d;best=n;} } return best; }
-let drag=null, pan=null, moved=false;
-cv.addEventListener('pointerdown', ev => { const n=pick(ev.offsetX,ev.offsetY); moved=false; cv.setPointerCapture(ev.pointerId); cv.classList.add('drag');
+let drag=null, pan=null, moved=false, down=null;
+const ptrs=new Map(); let pinch=null;  // dedos en pantalla y estado del pellizco
+const pinchInfo=()=>{ const [a,b]=[...ptrs.values()]; return {d:Math.hypot(a.x-b.x,a.y-b.y), x:(a.x+b.x)/2, y:(a.y+b.y)/2}; };
+cv.addEventListener('pointerdown', ev => { ptrs.set(ev.pointerId,{x:ev.offsetX,y:ev.offsetY});
+  if (ptrs.size===2){ if(drag){drag.fixed=false; drag=null;} pan=null; const p=pinchInfo(); pinch={d:p.d, k:T.k, w:toWorld(p.x,p.y)}; moved=true; return; }
+  down={x:ev.offsetX,y:ev.offsetY}; const n=pick(ev.offsetX,ev.offsetY); moved=false; cv.setPointerCapture(ev.pointerId); cv.classList.add('drag');
   if (n){ drag=n; n.fixed=true; } else pan={x:ev.offsetX-T.x, y:ev.offsetY-T.y}; });
 cv.addEventListener('pointermove', ev => {
+  if (ptrs.has(ev.pointerId)) ptrs.set(ev.pointerId,{x:ev.offsetX,y:ev.offsetY});
+  if (pinch && ptrs.size===2){ const p=pinchInfo(); T.k=Math.max(.05,Math.min(8,pinch.k*p.d/Math.max(pinch.d,1)));
+    T.x=p.x-pinch.w[0]*T.k; T.y=p.y-pinch.w[1]*T.k; return; }
+  if (down && !moved && Math.hypot(ev.offsetX-down.x, ev.offsetY-down.y) < 6) return;  // un toque no es un arrastre
   if (drag){ const [x,y]=toWorld(ev.offsetX,ev.offsetY); drag.x=x; drag.y=y; moved=true; alpha=Math.max(alpha,.15); return; }
   if (pan){ T.x=ev.offsetX-pan.x; T.y=ev.offsetY-pan.y; moved=true; return; }
   hover = pick(ev.offsetX,ev.offsetY); cv.style.cursor = hover ? 'pointer' : 'grab';
   if (hover){ tip.style.display='block'; tip.innerHTML = tipHTML(hover);
     const r=cv.getBoundingClientRect(); tip.style.left=Math.min(ev.offsetX+14, r.width-330)+'px'; tip.style.top=(ev.offsetY+14)+'px'; }
   else tip.style.display='none'; });
-cv.addEventListener('pointerup', ev => { cv.classList.remove('drag');
+const soltar = ev => { ptrs.delete(ev.pointerId); if (pinch){ if (ptrs.size<2) pinch=null; return; } };
+cv.addEventListener('pointercancel', ev => { soltar(ev); drag=null; pan=null; cv.classList.remove('drag'); });
+cv.addEventListener('pointerup', ev => { const eraPinch=!!pinch || ptrs.size>1; soltar(ev); cv.classList.remove('drag'); down=null;
+  if (eraPinch){ drag=null; pan=null; return; }
   if (drag){ if(!moved){ select(drag); } else drag.fixed = true; drag.fixed = moved; drag=null; return; }
   if (pan && !moved) select(null); pan=null; });
 cv.addEventListener('pointerleave', () => { hover=null; tip.style.display='none'; });
@@ -465,6 +477,7 @@ function load(name){ mode=name; G=build(name); st.cat={}; sel=null; path=null; p
 addEventListener('resize', () => { resize(); });
 $('#panel').onclick = () => { const a=$('#app'), off=a.classList.toggle('sin-panel');
   $('#panel').textContent = off ? 'Mostrar panel' : 'Ocultar panel'; resize(); fit(path ? [...path.nodes] : null); };
+if (matchMedia('(max-width:760px)').matches){ $('#app').classList.add('sin-panel'); $('#panel').textContent='Mostrar panel'; }
 resize(); load('espana'); loop();
 </script>
 </body>
