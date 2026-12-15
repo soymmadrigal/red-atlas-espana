@@ -10,7 +10,7 @@ En las vistas «Datos España» y «Datos red global» están las mismas relacio
 
 ## Cómo leer las relaciones
 
-Cada relación de la red española lleva su fuente y un estado. La C (confirmado) quiere decir que consta en la fuente citada, y son 238. La I (indicio) marca las 11 en las que alguien lo afirma pero falta confirmarlo en un registro o documento de origen. Un indicio es eso, un indicio, y conviene leerlo así.
+Cada relación de la red española lleva su fuente y un estado. La C (confirmado) quiere decir que hay un documento primario o dos fuentes que lo respaldan, y son 238. La I (indicio) marca las 11 que se apoyan en una sola fuente secundaria. Un indicio es eso, un indicio, y conviene leerlo así.
 
 Que dos personas o entidades estén unidas en el grafo significa lo que dice la relación (un cargo, un acto compartido, una subvención), y nada más. El mapa no atribuye intenciones a nadie.
 
