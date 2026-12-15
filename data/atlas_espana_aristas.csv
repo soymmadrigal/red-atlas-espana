@@ -1,0 +1,250 @@
+﻿Source,Target,Type,Weight,relacion,familia,estado,fecha,fuente
+atlas-network,instituto-juan-de-mariana,Undirected,1,socio (directorio),socio,C,2015-2021,Directorio Atlas (Wayback)
+atlas-network,civismo,Undirected,1,socio (directorio),socio,C,2015-2021,Directorio Atlas (Wayback)
+atlas-network,fundacion-internacional-para-la-libertad,Undirected,1,socio (directorio),socio,C,2015-2021,Directorio Atlas (Wayback)
+atlas-network,institucion-futuro,Undirected,1,socio (directorio),socio,C,2015-2021,Directorio Atlas (Wayback)
+atlas-network,fundacion-para-el-avance-de-la-libertad,Undirected,1,socio (directorio),socio,C,2017-2021,Directorio Atlas (Wayback)
+atlas-network,foro-regulacion-inteligente,Undirected,1,socio (directorio),socio,C,2019-2021,Directorio Atlas (Wayback)
+atlas-network,instituto-atlantico-de-gobierno-s.l,Undirected,1,socio (directorio),socio,C,2019-2021,Directorio Atlas (Wayback)
+atlas-network,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,socio (directorio),socio,C,2019-2021 (intermitente),Directorio Atlas (Wayback)
+atlas-network,centro-diego-de-covarrubias,Undirected,1,socio (directorio),socio,C,2020-2021,Directorio Atlas (Wayback)
+atlas-network,institut-ostrom-catalunya,Undirected,1,socio (directorio),socio,C,2020-2021,Directorio Atlas (Wayback)
+atlas-network,centro-atlantico-de-pensamiento-estrategico,Undirected,1,socio (directorio),socio,C,2015-2017,Directorio Atlas (Wayback)
+atlas-network,fundacion-burke,Undirected,1,socio (directorio),socio,C,2015,Directorio Atlas (Wayback)
+atlas-network,fundacion-iberoamerica-europa,Undirected,1,socio (directorio),socio,C,2015,Directorio Atlas (Wayback)
+atlas-network,objetivismo-internacional,Undirected,1,socio (directorio),socio,C,2017-2018,Directorio Atlas (Wayback)
+atlas-network,red-floridablanca,Undirected,1,socio (directorio),socio,C,2017-2018,Directorio Atlas (Wayback)
+atlas-network,navarra-center-for-international-development,Undirected,1,socio (directorio),socio,C,2017-2018,Directorio Atlas (Wayback)
+atlas-network,fundacion-libertad,Undirected,1,socio (directorio),socio,C,,Directorio Atlas (Wayback)
+atlas-network,fundacion-atlas-1853,Undirected,1,socio (directorio),socio,C,,Directorio Atlas (Wayback)
+atlas-network,universidad-francisco-marroquin,Undirected,1,socio (directorio),socio,C,,Directorio Atlas (Wayback)
+atlas-network,fundacion-para-el-progreso,Undirected,1,socio (directorio),socio,C,,Directorio Atlas (Wayback)
+atlas-network,heritage-foundation,Undirected,1,socio (directorio),socio,C,,Directorio Atlas (Wayback)
+atlas-network,cato-institute,Undirected,1,socio (directorio),socio,C,,Directorio Atlas (Wayback)
+atlas-network,acton-institute,Undirected,1,socio (directorio),socio,C,,Directorio Atlas (Wayback)
+atlas-network,instituto-ecuatoriano-de-economia-politica,Undirected,1,socio (directorio),socio,C,,Directorio Atlas (Wayback)
+atlas-network,instituto-de-ciencia-politica,Undirected,1,socio (directorio),socio,C,,Directorio Atlas (Wayback)
+atlas-network,fundacion-para-el-avance-de-la-libertad,Undirected,1,"subvención 45.000 $ (alquileres, sanidad)",dinero,C,pandemia,Grantee Report 2021
+atlas-network,fundacion-para-el-avance-de-la-libertad,Undirected,1,subvención Smart Bets ~25.000 $,dinero,C,2023,Atlas
+atlas-network,institut-ostrom-catalunya,Undirected,1,subvención Smart Bets 25.000 $,dinero,C,2024,Atlas
+atlas-network,instituto-juan-de-mariana,Undirected,1,Fisher Venture Grant (hasta 100.000 $),dinero,C,2009,Year in Review 2009
+atlas-network,elf-madrid-2024,Undirected,1,organiza,evento,C,2024-05,Fundalib; El Salto
+fundacion-para-el-avance-de-la-libertad,elf-madrid-2024,Undirected,1,coorganiza,evento,C,2024-05,Fundalib
+lasquetty,elf-madrid-2024,Undirected,1,discurso cena de gala,evento,C,2024-05,Fundalib
+fundacion-internacional-para-la-libertad,foro-atlantico-x,Undirected,1,organiza,evento,C,,Fundación ICO
+atlas-network,foro-atlantico-x,Undirected,1,apoya,evento,C,,Fundación ICO
+fundacion-ico,foro-atlantico-x,Undirected,1,apoya,evento,C,,Fundación ICO
+fundacion-internacional-para-la-libertad,foro-atlantico-xiv,Undirected,1,organiza,evento,C,2021,Público
+atlas-network,foro-atlantico-xiv,Undirected,1,coorganiza,evento,I,2021,Público
+nicula,fundacion-para-el-avance-de-la-libertad,Undirected,1,miembro,cargo,C,,Atlas
+nicula,atlas-network,Undirected,1,formación Atlas (Think Tank MBA / Academy),cargo,C,2016,Atlas
+yerro,institucion-futuro,Undirected,1,miembro,cargo,C,,Atlas
+yerro,atlas-network,Undirected,1,formación Atlas,cargo,C,2011,Atlas
+abascal,vox,Undirected,1,presidente,politica,C,,
+atlas-network,vox,Undirected,1,«alianza emergente»,socio,I,2023-12,El Español (fuentes de Vox)
+chafuen,abascal,Undirected,1,foto juntos en Buenos Aires,otro,C,2023-12-10,El Español; CTXT
+luina,instituto-juan-de-mariana,Undirected,1,exdirector ejecutivo,cargo,C,2018,Libre Mercado
+luina,universidad-francisco-marroquin,Undirected,1,profesor,cargo,C,,Libre Mercado
+soto,civismo,Undirected,1,director,cargo,C,2018-2021,Fortius Consulting
+martin-frias,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,ex-FAES,cargo,C,,Órganos de dirección de Disenso
+martin-frias,red-floridablanca,Undirected,1,cofundador,cargo,C,,Órganos de dirección de Disenso
+cader,instituto-atlantico-de-gobierno-s.l,Undirected,1,máster,cargo,C,,Órganos de dirección de Disenso
+chafuen,carta-madrid,Undirected,1,firma,firma,C,,PDF Carta de Madrid
+urruchurtu,carta-madrid,Undirected,1,firma,firma,C,,PDF Carta de Madrid
+ampuero,carta-madrid,Undirected,1,firma,firma,C,,PDF Carta de Madrid
+ghersi,carta-madrid,Undirected,1,firma,firma,C,,PDF Carta de Madrid
+escobar,carta-madrid,Undirected,1,firma,firma,C,,PDF Carta de Madrid
+mike-gonzalez,carta-madrid,Undirected,1,firma,firma,C,,PDF Carta de Madrid
+milei,carta-madrid,Undirected,1,firma,firma,C,,PDF Carta de Madrid
+urruchurtu,relial,Undirected,1,miembro,cargo,C,,
+ampuero,instituto-ecuatoriano-de-economia-politica,Undirected,1,directora,cargo,C,,
+escobar,instituto-de-ciencia-politica,Undirected,1,directora,cargo,C,,
+mike-gonzalez,heritage-foundation,Undirected,1,investigador,cargo,C,,
+chafuen,foro-madrid-2026,Undirected,1,ponente,evento,C,2026-08,Emol
+claro,foro-madrid-2026,Undirected,1,ponente,evento,C,2026-08,Emol
+heritage-foundation,foro-madrid-2026,Undirected,1,ponente,evento,C,2026-08,Emol
+claro,fundacion-para-el-progreso,Undirected,1,miembro,cargo,C,,
+instituto-juan-de-mariana,vox,Undirected,1,crítico («nacional-populista»),otro,C,2023,juandemariana.org
+fundacion-para-el-avance-de-la-libertad,vox,Undirected,1,crítico,otro,C,,fundalib.org
+fundacion-para-el-analisis-y-los-estudios-sociales,pp,Undirected,1,fundación del partido,politica,C,,
+aznar,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,preside,cargo,C,,
+aznar,instituto-atlantico-de-gobierno-s.l,Undirected,1,preside,cargo,C,,
+aznar,pp,Undirected,1,expresidente,politica,C,,
+chafuen,atlas-network,Undirected,1,expresidente,cargo,C,,
+chafuen,fundacion-internacional-para-la-libertad,Undirected,1,patronato,cargo,C,,fundacionfil.org
+chafuen,acton-institute,Undirected,1,vinculado,cargo,C,,
+salinas,atlas-network,Undirected,1,director Centro para América Latina,cargo,C,,
+salinas,fundacion-internacional-para-la-libertad,Undirected,1,patronato,cargo,C,,fundacionfil.org
+bongiovanni,fundacion-libertad,Undirected,1,dirige,cargo,C,,
+bongiovanni,fundacion-internacional-para-la-libertad,Undirected,1,director general,cargo,C,,fundacionfil.org
+fundacion-libertad,relial,Undirected,1,miembro,cargo,C,,
+lasquetty,pp,Undirected,1,dirigente,politica,C,,
+lasquetty,fundacion-internacional-para-la-libertad,Undirected,1,vicepresidente Relaciones Institucionales,cargo,C,,fundacionfil.org
+lasquetty,fundacion-para-el-avance-de-la-libertad,Undirected,1,valedor: apadrina y presenta su índice fiscal IACF (no es patrono),otro,C,2020-2024,elDiario.es 01/10/2026; fundalib.org
+lasquetty,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,exsecretario general,cargo,C,,
+lasquetty,universidad-francisco-marroquin,Undirected,1,exvicerrector,cargo,C,,
+alvarez-toledo,pp,Undirected,1,dirigente,politica,C,,
+alvarez-toledo,fundacion-internacional-para-la-libertad,Undirected,1,Comité Directivo,cargo,C,,fundacionfil.org
+alvarez-toledo,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,exdirectora internacional,cargo,C,,
+llamas,instituto-juan-de-mariana,Undirected,1,director,cargo,C,2023-,juandemariana.org
+llamas,fundacion-internacional-para-la-libertad,Undirected,1,Consejo de Directores Asociados,cargo,C,,fundacionfil.org
+llamas,atenea,Undirected,1,vinculado,cargo,C,,
+espinosa,atenea,Undirected,1,presidente,cargo,C,,
+espinosa,fundacion-internacional-para-la-libertad,Undirected,1,desayuno FIL,evento,C,2026-02-17,fundacionfil.org
+feijoo,pp,Undirected,1,presidente,politica,C,,
+feijoo,fundacion-internacional-para-la-libertad,Undirected,1,desayuno FIL,evento,C,2026-04-14,fundacionfil.org
+izquierdo,fundacion-iberoamerica-europa,Undirected,1,preside,cargo,C,,
+izquierdo,fundacion-internacional-para-la-libertad,Undirected,1,patronato,cargo,C,,fundacionfil.org
+izquierdo,pp,Undirected,1,senador y diputado del PP,politica,C,1989-2004,Congreso
+bernaldo,fundacion-internacional-para-la-libertad,Undirected,1,patronato,cargo,C,,fundacionfil.org
+bernaldo,atlas-network,Undirected,1,«asesor de Atlas»,cargo,I,,Biografía comercial
+ampuero,fundacion-internacional-para-la-libertad,Undirected,1,patronato,cargo,C,,fundacionfil.org
+ghersi,fundacion-internacional-para-la-libertad,Undirected,1,patronato,cargo,C,,fundacionfil.org
+vasquez,fundacion-internacional-para-la-libertad,Undirected,1,patronato,cargo,C,,fundacionfil.org
+vasquez,cato-institute,Undirected,1,investigador,cargo,C,,
+milei,instituto-juan-de-mariana,Undirected,1,Premio Juan de Mariana,premio,C,2024-06-21,
+simonetta,fundacion-atlas-1853,Undirected,1,dirige,cargo,C,,
+manso,centro-diego-de-covarrubias,Undirected,1,presidente,cargo,C,2024-,centrocovarrubias.org (junta 2025; Memoria 2010-2024)
+manso,vox,Undirected,1,exdiputado y coordinador del programa económico,politica,C,2019-2023,Libertad Digital; Wikipedia
+contreras,centro-diego-de-covarrubias,Undirected,1,vocal de la junta,cargo,C,2025,centrocovarrubias.org (junta 2025; Memoria 2010-2024)
+contreras,vox,Undirected,1,diputado,politica,C,2019-,Wikipedia; prensa
+le-senne,centro-diego-de-covarrubias,Undirected,1,junta directiva,cargo,C,2022,Memoria CDC p. 44
+le-senne,vox,Undirected,1,presidente del Parlament balear,politica,C,2023-,3Cat
+chafuen,centro-diego-de-covarrubias,Undirected,1,interviene en acto con Espinosa,evento,C,2024-06-19,Memoria CDC p. 57
+espinosa,centro-diego-de-covarrubias,Undirected,1,ponente,evento,C,2016-2024,Memoria CDC
+espinosa,vox,Undirected,1,exportavoz (salió en 2023),politica,C,,Infobae
+aguirre,centro-diego-de-covarrubias,Undirected,1,premio,premio,C,2022,Memoria CDC
+aguirre,pp,Undirected,1,expresidenta del PP de Madrid,politica,C,,
+vidal-quadras,centro-diego-de-covarrubias,Undirected,1,premio,premio,C,2024,Memoria CDC
+vidal-quadras,vox,Undirected,1,cofundador,politica,C,,
+vidal-quadras,pp,Undirected,1,exeurodiputado,politica,C,,
+lasquetty,centro-diego-de-covarrubias,Undirected,1,Día de la Libertad,evento,C,2023,Memoria CDC
+guindos,navarra-center-for-international-development,Undirected,1,comité asesor (como ministro),cargo,C,2016-,Wayback ncid.unav.edu 2016 y 2017
+guindos,pp,Undirected,1,ministro del Gobierno del PP,politica,C,2011-2018,BCE (CV)
+gil-casares,navarra-center-for-international-development,Undirected,1,comité asesor,cargo,C,2016-,Wayback ncid.unav.edu 2016 y 2017
+gil-casares,pp,Undirected,1,asesor de la fundación del PP; ex secretario de Estado con Aznar,politica,C,2023,pp.es (nota 14-03-2023)
+jm-marco,fundacion-burke,Undirected,1,patrono,cargo,C,2011-2012,Wayback fundacionburke.org/organos
+jm-marco,vox,Undirected,1,candidato al Senado y a la Asamblea de Madrid,politica,C,2019,BOE 30-05-2019
+lopez-alegre,fundacion-burke,Undirected,1,patrono,cargo,C,2011-2012,Wayback fundacionburke.org/organos
+lopez-alegre,pp,Undirected,1,exdiputado en el Parlament,politica,C,,The Objective; Público
+lopez-alegre,valents,Undirected,1,secretario de organización,politica,C,2022-,The Objective
+liggio,fundacion-burke,Undirected,1,Patronato de Honor,cargo,C,2008,Wayback fundacionburke.org/organos
+liggio,atlas-network,Undirected,1,vicepresidente ejecutivo,cargo,C,,Wikipedia
+feulner,fundacion-burke,Undirected,1,Patronato de Honor y patrono,cargo,C,2008-2011,Wayback fundacionburke.org/organos
+feulner,heritage-foundation,Undirected,1,fundador,cargo,C,,
+fundacion-burke,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,coorganizan Índice de Libertad Económica,evento,C,2009-05,Wayback fundacionburke.org
+vidal-quadras,fundacion-burke,Undirected,1,cena-coloquio,evento,C,2011-02,Wayback fundacionburke.org
+sanchez-cruz,foro-regulacion-inteligente,Undirected,1,director y cofundador,cargo,C,2017-,regulacioninteligente.org
+sanchez-cruz,instituto-juan-de-mariana,Undirected,1,coordinador de estudios,cargo,C,,juandemariana.org
+lasquetty,foro-regulacion-inteligente,Undirected,1,presenta su libro; clausura jornada,evento,C,2021-2022,regulacioninteligente.org; FRdelPino
+llamas,foro-regulacion-inteligente,Undirected,1,presenta su libro,evento,C,2022-03-02,regulacioninteligente.org
+ayuso,foro-regulacion-inteligente,Undirected,1,acto sobre su libro,evento,C,2022,Fundación Rafael del Pino
+ayuso,pp,Undirected,1,presidenta de la Comunidad de Madrid,politica,C,,
+ayuso,institucion-futuro,Undirected,1,conferencia,evento,C,,Dossier IF 2024
+ayuso,civismo,Undirected,1,premio,premio,I,2021,elDiario.es
+aracama,institucion-futuro,Undirected,1,presidente y vicepresidente,cargo,C,2019-,ifuturo.org
+aracama,upn,Undirected,1,consejero de Economía (independiente),politica,C,1996-1999,Parlamento de Navarra
+pomes,institucion-futuro,Undirected,1,director fundador,cargo,C,2003-2005,Memoria IF 2005
+pomes,civismo,Undirected,1,presidente,cargo,C,,Memoria Civismo
+lasquetty,civismo,Undirected,1,patrono,cargo,C,2024-,civismo.org/patronato; elDiario.es
+isidoro-sanchez,centro-atlantico-de-pensamiento-estrategico,Undirected,1,miembro,cargo,C,2013-2017,Wayback catpe.es
+isidoro-sanchez,cc,Undirected,1,exeurodiputado,politica,C,1992-2003,Parltrack
+atlas-network,fundacion-ecuador-libre1,Undirected,1,socio (directorio),socio,C,,Directorio Atlas (Wayback)
+atlas-network,european-policy-information-center,Undirected,1,socio (directorio),socio,C,,Directorio Atlas (Wayback)
+atlas-network,mont-pelerin-society,Undirected,1,socio (directorio),socio,C,,Directorio Atlas (Wayback)
+atlas-network,foro-atlantico-xviii,Undirected,1,colaborador,evento,C,2025-07-02,casamerica.es
+fundacion-internacional-para-la-libertad,foro-atlantico-xviii,Undirected,1,organiza (con la Comunidad de Madrid),evento,C,2025-07-02,casamerica.es
+ayuso,foro-atlantico-xviii,Undirected,1,clausura,evento,C,2025-07-02,comunidad.madrid
+espinosa,foro-atlantico-xviii,Undirected,1,ponente,evento,C,2025-07-02,casamerica.es
+aguirre,foro-atlantico-xviii,Undirected,1,ponente,evento,C,2025-07-02,casamerica.es
+jm-marco,fundacion-internacional-para-la-libertad,Undirected,1,patrono fundador,cargo,C,2002,BOE-A-2004-4409
+ayuso,fundacion-internacional-para-la-libertad,Undirected,1,ponente en Foros Atlánticos XIII y XIV,evento,C,2020-2021,Vozpópuli; fundacionfil.org
+fundacion-ico,fundacion-internacional-para-la-libertad,Undirected,1,subvención 11.800 €,dinero,C,2019-2020,Vozpópuli; Fundación ICO
+atlas-network,fundacion-iberoamerica-europa,Undirected,1,cofinanciador (declarado por la FIE),dinero,I,,fundacionfie.org
+bongiovanni,fundacion-iberoamerica-europa,Undirected,1,patrono,cargo,I,2012,El Diario Exterior
+calzada,instituto-juan-de-mariana,Undirected,1,presidente,cargo,C,2005-,juandemariana.org
+calzada,universidad-francisco-marroquin,Undirected,1,exrector,cargo,C,,juandemariana.org
+llamas,pp,Undirected,1,viceconsejero de Economía (Gobierno del PP de Madrid),politica,C,2021-2023,Decreto 127/2021; BOCM 06-07-2023
+jaime-martinez,instituto-juan-de-mariana,Undirected,1,colaborador,cargo,C,,Portal de Transparencia CAM
+jaime-martinez,red-floridablanca,Undirected,1,colaborador,cargo,C,,Portal de Transparencia CAM
+jaime-martinez,pp,Undirected,1,director general de Economía (Gobierno del PP de Madrid),politica,C,2025-,Portal de Transparencia CAM
+abascal,instituto-juan-de-mariana,Undirected,1,asiste al Premio Juan de Mariana a Milei,evento,C,2024-06-21,elDiario.es
+chafuen,instituto-juan-de-mariana,Undirected,1,Premio Juan de Mariana,premio,C,2018,juandemariana.org
+luina,instituto-juan-de-mariana,Undirected,1,vuelve como responsable de Formación,cargo,C,2023-,juandemariana.org
+almudena-negro,fundacion-para-el-avance-de-la-libertad,Undirected,1,consejo asesor honorífico,cargo,C,2021-2023,fundalib.org; elDiario.es 01/10/2026
+almudena-negro,pp,Undirected,1,Comité Ejecutivo; alcaldesa de Torrelodones,politica,C,,fundalib.org; prensa
+tom-palmer,fundacion-para-el-avance-de-la-libertad,Undirected,1,presidente de honor,cargo,C,2025-,fundalib.org
+tom-palmer,atlas-network,Undirected,1,vicepresidente ejecutivo,cargo,C,,fundalib.org
+juan-pina,fundacion-para-el-avance-de-la-libertad,Undirected,1,secretario del patronato,cargo,C,2015-,fundalib.org
+juan-pina,partido-libertario,Undirected,1,presidente,politica,I,,fuente secundaria
+atlas-network,fundacion-para-el-avance-de-la-libertad,Undirected,1,financia documental,dinero,C,2022,fundalib.org
+naumann,fundacion-para-el-avance-de-la-libertad,Undirected,1,financia documental,dinero,C,2022,fundalib.org
+fundacion-para-el-avance-de-la-libertad,european-policy-information-center,Undirected,1,miembro,cargo,C,,fundalib.org
+feijoo,fundacion-para-el-avance-de-la-libertad,Undirected,1,reunión sobre fiscalidad en Génova,evento,C,2022,fundalib.org
+schwartz,civismo,Undirected,1,vicepresidente,cargo,C,2019-,civismo.org/patronato
+schwartz,mont-pelerin-society,Undirected,1,presidente,cargo,C,2014-2016,Wikipedia
+huarte,civismo,Undirected,1,vicepresidente,cargo,C,2019-,civismo.org/patronato
+huarte,fundacion-internacional-para-la-libertad,Undirected,1,Consejo Empresario Asesor,cargo,C,,civismo.org (bio)
+cabrillo,civismo,Undirected,1,secretario del patronato,cargo,C,,Memoria Civismo 23-25
+cabrillo,pp,Undirected,1,Cámara de Cuentas de Madrid a propuesta del PP,politica,C,2024-,BOCM 15-04-2024
+cabrillo,instituto-atlantico-de-gobierno-s.l,Undirected,1,profesor,cargo,C,2021,Wayback IADG claustro
+carlos-espinosa,civismo,Undirected,1,patrono,cargo,C,2019-2021,Wayback civismo.org/patronato
+carlos-espinosa,espinosa,Undirected,1,padre,otro,C,,
+carlos-espinosa,pp,Undirected,1,Alto Comisionado Marca España (Gobierno Rajoy),politica,C,,
+carlos-espinosa,centro-diego-de-covarrubias,Undirected,1,premio,premio,C,2023,Memoria CDC
+guivernau,civismo,Undirected,1,director general,cargo,I,2024-,civismo.org/equipo; On Think Tanks
+guivernau,valents,Undirected,1,secretario general,politica,I,2023,The Objective
+lacalle,civismo,Undirected,1,red CASME,cargo,C,,Memoria Civismo 23-25
+lacalle,pp,Undirected,1,candidato al Congreso y asesor de Casado,politica,C,2019,El Independiente
+civismo,european-policy-information-center,Undirected,1,cofundador,cargo,C,2014,Atlas (Wayback)
+ayuso,civismo,Undirected,1,discurso de cierre en homenaje,evento,C,,Memoria Civismo 23-25
+benjumea,red-floridablanca,Undirected,1,cofundadora y directora,cargo,C,2015-2018,Wayback redfloridablanca.es/equipo (comprobado)
+benjumea,pp,Undirected,1,eurodiputada; jefa adjunta del gabinete de Casado,politica,C,2018-,Wikipedia; PPE
+benjumea,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,patrona,cargo,C,,fundacionfaes.org/patronato
+chafuen,red-floridablanca,Undirected,1,consejo asesor (como presidente de Atlas),cargo,C,2015-2018,Wayback redfloridablanca.es/equipo (comprobado)
+ruperez,red-floridablanca,Undirected,1,consejo asesor,cargo,C,2015-2020,Wayback redfloridablanca.es/equipo
+ruperez,pp,Undirected,1,exvicepresidente y exdiputado,politica,C,,
+ruperez,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,patrono,cargo,C,2019-2021,Memorias FAES
+ruperez,instituto-atlantico-de-gobierno-s.l,Undirected,1,profesor,cargo,C,2021,Wayback IADG claustro
+nasarre,red-floridablanca,Undirected,1,consejo asesor,cargo,C,2015-2020,Wayback redfloridablanca.es/equipo
+nasarre,pp,Undirected,1,diputado,politica,C,2000-2015,
+delibes,red-floridablanca,Undirected,1,consejo asesor,cargo,C,2015-2020,Wayback redfloridablanca.es/equipo
+delibes,pp,Undirected,1,viceconsejera de Educación de Madrid y concejala,politica,C,2007-2017,Wikipedia
+jm-marco,red-floridablanca,Undirected,1,consejo asesor,cargo,C,,Wayback redfloridablanca.es/equipo
+martin-frias,vox,Undirected,1,eurodiputado (Patriots),politica,C,2024-,Parlamento Europeo; Parltrack
+bardaji,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,director de política internacional,cargo,C,2004-2006,Maldita; El Español
+bardaji,vox,Undirected,1,Comité Ejecutivo Nacional,politica,C,2018-,Maldita; El Español
+lasso,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,patrono,cargo,C,,fundacionfaes.org/patronato
+lasso,fundacion-ecuador-libre1,Undirected,1,fundador,cargo,C,,Atlas; Primicias
+lasso,instituto-atlantico-de-gobierno-s.l,Undirected,1,Consejo Académico y Social,cargo,C,2020,Wayback IADG
+rocio-albert,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,patrona,cargo,C,2019-,Memorias FAES
+rocio-albert,instituto-atlantico-de-gobierno-s.l,Undirected,1,profesora,cargo,C,2021,Wayback IADG claustro
+rocio-albert,pp,Undirected,1,consejera de Economía de Ayuso,politica,C,2023-,Portal de Transparencia CAM
+quintanilla,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,director de publicaciones,cargo,C,2012-2016,Wayback IADG claustro; UNIR
+quintanilla,instituto-atlantico-de-gobierno-s.l,Undirected,1,director académico,cargo,C,2016-2021,Wayback IADG claustro
+quintanilla,pp,Undirected,1,diputado,politica,I,2022-,democrata.es
+pizarro,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,vicepresidente,cargo,C,2019-,Memorias FAES
+pizarro,instituto-atlantico-de-gobierno-s.l,Undirected,1,Consejo Académico y Social,cargo,C,2020,Wayback IADG
+pizarro,pp,Undirected,1,exdiputado,politica,C,,
+pizarro,fundacion-burke,Undirected,1,invitado de honor en cena,evento,C,2009,Wayback fundacionburke.org
+instituto-atlantico-de-gobierno-s.l,fundacion-para-el-analisis-y-los-estudios-sociales,Undirected,1,comparten sede (Ruiz de Alarcón 13),otro,C,2021,Wayback IADG; Memoria FAES 2021
+huerta-de-soto,fundacion-para-el-avance-de-la-libertad,Undirected,1,financia: 40.022 € (su fundación),dinero,C,2025,elDiario.es 01/10/2026 (A. M. Vélez) (dato de Juan Pina)
+huerta-de-soto,instituto-juan-de-mariana,Undirected,1,financia: 7.500 €,dinero,C,,elDiario.es 01/10/2026 (A. M. Vélez)
+eusebio-gonzalez,fundacion-para-el-avance-de-la-libertad,Undirected,1,figuró en su consejo (nombramiento no formalizado),cargo,I,,elDiario.es 01/10/2026 (A. M. Vélez)
+eusebio-gonzalez,pp,Undirected,1,alto cargo del Gobierno de Ayuso (Agencia de Vivienda Social),politica,C,,elDiario.es 01/10/2026 (A. M. Vélez)
+fundacion-para-el-avance-de-la-libertad,pp,Undirected,1,"contratos menores de ayuntamientos del PP (Ciudad Real, Alicante); 26.005,79 € con Santa Cruz",dinero,C,2022-,elDiario.es 01/10/2026 (A. M. Vélez)
+brad-lips,atlas-network,Undirected,1,consejero delegado,cargo,C,,
+brad-lips,elf-madrid-2024,Undirected,1,maestro de ceremonias,evento,C,2024-05,elDiario.es 01/10/2026 (A. M. Vélez)
+almudena-negro,elf-madrid-2024,Undirected,1,participa,evento,C,2024-05,elDiario.es 01/10/2026 (A. M. Vélez)
+abello,civismo,Undirected,1,patrono y financiador,dinero,C,,civismo.org/patronato; elDiario.es 20/10/2026 (A. M. Vélez)
+revoredo,civismo,Undirected,1,patrona y financiadora,dinero,C,,civismo.org/patronato; elDiario.es 20/10/2026 (A. M. Vélez)
+ayuso,comida-civismo-2026,Undirected,1,asiste (no figura en su agenda pública),evento,C,2026-01-15,elDiario.es 20/10/2026 (A. M. Vélez)
+rocio-albert,comida-civismo-2026,Undirected,1,asiste (no figura en su agenda pública),evento,C,2026-01-15,elDiario.es 20/10/2026 (A. M. Vélez)
+civismo,comida-civismo-2026,Undirected,1,reúne a sus donantes y su cúpula,evento,C,2026-01-15,elDiario.es 20/10/2026 (A. M. Vélez)
+abello,comida-civismo-2026,Undirected,1,asiste,evento,C,2026-01-15,elDiario.es 20/10/2026 (A. M. Vélez)
+revoredo,comida-civismo-2026,Undirected,1,asiste,evento,C,2026-01-15,elDiario.es 20/10/2026 (A. M. Vélez)
+huarte,comida-civismo-2026,Undirected,1,asiste,evento,C,2026-01-15,elDiario.es 20/10/2026 (A. M. Vélez)
+cabrillo,comida-civismo-2026,Undirected,1,asiste,evento,C,2026-01-15,elDiario.es 20/10/2026 (A. M. Vélez)
+atlas-network,civismo,Undirected,1,socio desde 2011,socio,C,2011,elDiario.es 20/10/2026 (A. M. Vélez)
+atlas-network,instituto-juan-de-mariana,Undirected,1,subvenciones: más de 25.000 $,dinero,C,2009-2011,Annual Report 2011
+atlas-network,civismo,Undirected,1,Leveraging Indices Grant (sin importe),dinero,C,2015,Atlas (Wayback)
