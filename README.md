@@ -2,7 +2,7 @@
 
 Atlas Network es una fundación de Arlington (Virginia, Estados Unidos) que conecta y financia a cientos de think tanks liberales y libertarios en todo el mundo. Esta aplicación es un mapa de esa red y, sobre todo, de su parte española: qué organizaciones de aquí han sido socias de Atlas, quién se sienta en sus patronatos, qué dinero ha circulado y por dónde pasan los puentes hacia los partidos.
 
-Se puede consultar en [Streamlit Community Cloud](https://share.streamlit.io) y tiene tres vistas.
+Se puede consultar en [red-atlas-espana.streamlit.app](https://red-atlas-espana.streamlit.app) y tiene tres vistas.
 
 El visor interactivo dibuja dos grafos. El de España tiene 114 nodos (16 socios españoles de Atlas, 68 personas, partidos, eventos y otras entidades) y 249 relaciones, clasificadas por tipo: cargos, eventos, política, pertenencia a la red, dinero, firmas de manifiestos y premios. El global reúne a los 724 socios que figuraban en el directorio público de Atlas entre 2015 y 2021, de 170 países, y une a dos organizaciones cuando Atlas las cita juntas en sus propios artículos. Son 4.089 relaciones, y el grosor de cada línea indica cuántos artículos comparten.
 
